@@ -4,13 +4,34 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width">
-  <title>replit</title>
-  <link href="style.css" rel="stylesheet" type="text/css" />
+  <title>Sierra VR scene</title>
+<script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+  <script src="https://unpkg.com/aframe-environment-component/dist/aframe-environment-component.min.js"></script>
 </head>
-
 <body>
-  Hello world
-  <script src="script.js"></script>
+  <a-scene>
+    <a-entity environment="preset: forest; ground:flat; groundTexture:walkernoise dressingAmount: 800; skyType: gradient ; skyColor: pink
+    ;horizonColor : orange"></a-entity>
+<!-- Museum floor starts here -->
+    <a-cylinder id="floor" position="0 0 0" radius="7.5" color="grey" height="0.1"></a-cylinder>
+  <a-box id="wall 1" position="0 1.473 4.907" rotation="0 0 0" scale="10 3 0.2" color="white"></a-box>
+  <a-box id="wall 2" position="0 1.473 -4.907" rotation="0 0 0" scale="10 3 0.2" color="white"></a-box>
+  <a-box id="wall 3" position="5.049 1.454 -0.008" rotation="0 -90 0" scale="10 3 0.2" color="white"></a-box>
+ <a-box id="wall 4" position="-5.049 1.454 -0.008" rotation="0 -90 0" scale="10 3 0.2" color="white"></a-box>
+   <!-- Musuem Roof starts here -->
+<a-cylinder id="roof1front" segments-radial="3" position="0 3.874 4.907" rotation="-90 0 0" scale="5.774 0.2 1.8" color="pink"></a-cylinder>
+<a-cylinder id="triangle_front" segments-radial="3" position="0 3.874 4.907" rotation="-90 0 0" scale="5.774 0.2 1.8" color="pink"></a-cylinder>
+<a-cylinder id="triangle_front" segments-radial="3" position="0 3.874 -4.907" rotation="-90 0 0" scale="5.774 0.2 1.8" color="pink"></a-cylinder>
+  <a-box id="roof_right" position="2.580 4.328 0" rotation="28.433 90 0" scale="10.931 0.20 6.110" color="pink"></a-box>
+<a-box id="roof_right" position="-2.580 4.328 -0.017" rotation="28.433 -90 0" scale="10.931 0.20 6.130" color="pink"></a-box>
+    <a-plane id="art1" src="hibiscus.jpg" scale="2 2 0.05" rotation="0 0 0" position="2.135 1.680 -4.792"></a-plane>
+    <a-plane id="art1" src="kitten_picture.jpg" 
+  scale="2 2 0.05" rotation="0 -90.00" position="4.413 1.390 -1.687"></a-plane>
+    <a-plane id="art1" src="TateMcraeAlbum.jpg" scale="2 2 0.05" rotation="0 90.000 0" position="-4.800 1.702 -0.234"></a-plane>
+    <a-plane id="art1" src="PurpleBeachSunsetPainting.jpg" scale="2 2 0.05" rotation="0 0 0" position="-1.732 1.672 -4.792"></a-plane>
+       <a-plane id="art1" src="netball_intercept.jpg" scale="2 2 0.05" rotation="0 0 0" position="-1.732 1.672 -4.792"></a-plane>
+    
+  </a-scene>
 </body>
 
 </html>
